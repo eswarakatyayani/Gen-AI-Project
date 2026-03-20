@@ -1,0 +1,8 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://XYZ.mongodb.net/ai-ticket-db
+  application:
+    name: Project
+server:
+  port: 8080
